@@ -11,6 +11,11 @@ module.exports = (sequelize, DataTypes) => {
       allowNull: false
     },
     boleta: DataTypes.STRING(50),
+    prefijo: {
+      type: DataTypes.STRING(10),
+      allowNull: true,
+      defaultValue: null
+    },
     importe: {
       type: DataTypes.DECIMAL(10, 2),
       allowNull: false
